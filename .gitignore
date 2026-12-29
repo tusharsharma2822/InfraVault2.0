@@ -1,0 +1,51 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Node.js and React
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Application secrets
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.p12
+*.jks
+
+# Runtime files
+uploads/
+storage/
+previews/
+logs/
+*.log
+tmp/
+
+# Database files and backups
+data/
+backups/
+dump/
