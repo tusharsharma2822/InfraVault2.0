@@ -1,4 +1,3 @@
-
 # InfraVault 2.0
 
 A secure, centralized infrastructure documentation
